@@ -119,6 +119,18 @@ The agent **cannot** access Jira or Confluence directly — only via tools.
 
 ---
 
+Example Stories
+Story points are a relative unit of effort used in Agile (Scrum) to estimate a user story.
+
+Story	                     Story Points	                     Why
+Change button text	              1	              Simple UI change
+Validate login credentials	       3	              Backend logic + error handling
+User registration flow	       5	              DB, validation, encryption
+OAuth login (Google)	              8	              External APIs + edge cases
+
+So when you assigned:
+“User Login – Validate credentials” → 3 points
+
 ## 5. File‑by‑File Explanation
 
 ### 📁 app/config.py
